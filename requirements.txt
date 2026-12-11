@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+deepface>=0.0.93
+opencv-python-headless
+numpy
+pydantic
+requests
+httpx
+onnxruntime>=1.18.0
+Pillow>=10.1
+scikit-learn>=1.4
+matplotlib>=3.8
